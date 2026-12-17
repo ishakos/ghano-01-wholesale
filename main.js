@@ -266,10 +266,11 @@ document.getElementById("orderForm")?.addEventListener("submit", async function 
 });
 
 const PACK_PRICES = {
-  "30 كتاب": 2350,
-  "40 كتاب": 2950,
-  "50 كتاب": 3400,
+  "30 مصحف": 2100,
+  "50 مصحف": 3200,
+  "100 مصحف": 6000,
 };
+
 
 function extractPrice(packString) {
   // First try lookup by pack name (new format: "10 مصاحف")
