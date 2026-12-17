@@ -266,9 +266,9 @@ document.getElementById("orderForm")?.addEventListener("submit", async function 
 });
 
 const PACK_PRICES = {
-  "30 مصحف": 2100,
-  "50 مصحف": 3200,
-  "100 مصحف": 6000,
+  "30 كتاب": 2100,
+  "50 كتاب": 3200,
+  "100 كتاب": 6000,
 };
 
 
